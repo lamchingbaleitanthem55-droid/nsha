@@ -1,0 +1,9 @@
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+#board{
+    /*background-color: rgb(20, 177, 250)*/
+    background-image: url("./sky.png");
+}
